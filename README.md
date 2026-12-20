@@ -25,7 +25,7 @@ NOTE FOR MAC DESKTOPS: This patcher does work on Mac desktops but because macOS 
 # Tested Devices for macOS Sierra
 | Model Identifier | Notes | Tested by |
 | :--- | :--- | :--- |
-`MacBookPro5,2` | Everything works except keyboard and trackpad | [@hashTTTB](https://github.com/hashTTTB/) |
+`MacBookPro5,2` | Everything works except keyboard, trackpad, middle USB port adn Bluetooth| [@hashTTTB](https://github.com/hashTTTB/) |
 
 
 
