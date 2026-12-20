@@ -13,12 +13,9 @@ if [[ $CHOICE=="1" ]]; then
     printf "Type the 5th letter of your EFI Partition Identifier from your USB Drive. (e.g., 3): "
     read NUM
 
-    BASE_DIR="$(cd "$(dirname "$0")" && pwd)"
-
-
     sudo diskutil mount disk${NUM}s1
     rm -rf /Volumes/EFI/EFI
-    cp -R "$BASE_DIR/EFI" /Volumes/EFI/
+    cp -R "EFI" /Volumes/EFI/
     sudo diskutil unmount /dev/disk${NUM}s1
 else
     exit 0
