@@ -19,10 +19,12 @@ MacBook Pro 15/17", Early 2008, Unibody  or later | `MacBookPro4,1`+ | While pat
 MacBook 13", Late 2008, Unibody  or later | `MacBook5,1`+ | - |
 MacBook Air 13", Late 2008 or later | `MacBookAir2,1`+ | While patching works on the MacBookAir2,1 (Late 2008), WI-FI doesn't. |
 
+NOTE FOR MAC DESKTOPS: This patcher does work on Mac desktops but because macOS thinks your Mac is a MacBook Pro 7,1, macOS will be extremely buggy.
+
 # Tested Devices
 | Model Identifier | Notes | OS |
 | :--- | :--- | :--- |
 `MacBookPro5,2` | Everything works expect keyboard and trackpad | macOS Sierra |
 
-NOTE FOR MAC DESKTOPS: This patcher does work on Mac desktops but because macOS thinks your Mac is a MacBook Pro 7,1, macOS will be extremely buggy.
+
 
