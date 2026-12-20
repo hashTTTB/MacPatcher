@@ -24,7 +24,7 @@ NOTE FOR MAC DESKTOPS: This patcher does work on Mac desktops but because macOS 
 # Tested Devices
 | Model Identifier | Notes | OS |
 | :--- | :--- | :--- |
-`MacBookPro5,2` | Everything works expect keyboard and trackpad | macOS Sierra |
+`MacBookPro5,2` | Everything works except keyboard and trackpad | macOS Sierra |
 
 
 
