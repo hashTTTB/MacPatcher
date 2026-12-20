@@ -1,17 +1,23 @@
 # MacPatcher
 A tool that allows you to install macOS on an unsupported mac.
 
-Versions that can be patched: macOS Sierra.
+WARNING: Because this project is still in beta, backup all of your important data in case something goes wrong
+# macOS Support Status
+| Version | Status | Notes
+| :--- | :--- | :---
+macOS 10.12 Sierra | Supported | Keyboard and trackpad doesn't work |
+macOS 10.13 High Sierra | Not yet | - |
+macOS 10.14 Mojave | Not yet | - |
+macOS 10.15 Catalina | Not yet | - |
+macOS 11 Big Sur | Not yet | - |
+macOS 12 Monterey | Not yet | - |
+
 # Supported Devices
-A MacBook Pro 5,1 (15", Late 2008, Unibody) or later.
-
-A MacBook 5,1 (13", Late 2008, Unibody) or later.
-
-A MacBook Air 2,1 (13", Mid 2009) or later.
-
-# Unsupported Devices
-A MacBook Pro 4,1 (15", Early 2008) or older (Patcher works on 4,1 but WIFI doesn't).
-
-A MacBook Air 2,1 (13", Late 2008) or older (Patcher works on 2,1 but WIFI doesn't).
+| Model | Identifier | Notes |
+| :--- | :--- | :--- |
+MacBook Pro 15/17", Early 2008, Unibody  or later | `MacBookPro4,1`+ | While patching works on the MacBookPro4,1 , WI-FI doesn't. |
+MacBook 13", Late 2008, Unibody  or later | `MacBook5,1`+ | - |
+MacBook Air 13", Late 2008 or later | `MacBookAir2,1`+ | While patching works on the MacBookAir2,1 (Late 2008), WI-FI doesn't. |
 
 NOTE FOR MAC DESKTOPS: This patcher does work on Mac desktops but because macOS thinks your Mac is a MacBook Pro 7,1, macOS will be extremely buggy.
+
