@@ -22,10 +22,10 @@ MacBook Air 13", Late 2008 or later | `MacBookAir2,1`+ | While patching works on
 
 NOTE FOR MAC DESKTOPS: This patcher does work on Mac desktops but because macOS thinks your Mac is a MacBook Pro 7,1, macOS will be extremely buggy.
 
-# Tested Devices
-| Model Identifier | Notes | OS |
+# Tested Devices for macOS Sierra
+| Model Identifier | Notes | Tested by |
 | :--- | :--- | :--- |
-`MacBookPro5,2` | Everything works except keyboard and trackpad | macOS Sierra |
+`MacBookPro5,2` | Everything works except keyboard and trackpad | @hashTTTB |
 
 
 
