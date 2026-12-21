@@ -20,7 +20,8 @@ MacBook Pro 15/17", Early 2008  or later | `MacBookPro4,1`+ | While patching wor
 MacBook 13", Late 2008, Unibody  or later | `MacBook5,1`+ | - |
 MacBook Air 13", Late 2008 or later | `MacBookAir2,1`+ | While patching works on the `MacBookAir2,1` (Late 2008), Wi-Fi don't. |
 
-Notes:
+## Notes:
+
 There are two revisions of the `MacBookAir2,1`, a Late 2008 model and a Mid 2009 model. While both are supported, the Late 2008 model won't have working Wi-Fi.
 
 While this patcher does work on Mac desktops, because macOS thinks your Mac is a `MacBookPro7,1`, macOS will run extremely buggy.
