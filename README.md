@@ -27,8 +27,8 @@ There are two revisions of the `MacBookAir2,1`, a Late 2008 model and a Mid 2009
 While this patcher does work on Mac desktops, because macOS thinks your Mac is a `MacBookPro7,1`, macOS will run extremely buggy.
 
 # Tested Devices for macOS Sierra
-| Model Identifier | Notes | Tested by |
-| :--- | :--- | :--- |
+| Model | Identifier | Notes | Tested by |
+| :--- | :--- | :--- | :--- |
 `MacBookPro5,2` | Everything works except keyboard, trackpad, middle USB port and Bluetooth| [@hashTTTB](https://github.com/hashTTTB/) |
 
 
