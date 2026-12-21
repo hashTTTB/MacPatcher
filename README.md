@@ -3,7 +3,7 @@ A tool that allows you to install macOS on an unsupported mac.
 
 WARNING: Because this project is still in beta, back up all of your important data in case something goes wrong.
 
-# macOS Support Status
+# macOS Patching Status
 | Version | Status | Notes |
 | :--- | :--- | :--- |
 macOS 10.12 Sierra | Supported | Keyboard, trackpad, Bluetooth, middle USB port, and Wi-Fi don't work on some models.
