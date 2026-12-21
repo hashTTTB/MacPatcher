@@ -7,6 +7,7 @@ WARNING: Because this project is still in beta, back up all of your important da
 | Version | Status | Notes |
 | :--- | :--- | :--- |
 macOS 10.12 Sierra | Supported | Keyboard, trackpad, Bluetooth, middle USB port, and Wi-Fi don't work on some models.
+macOS 10.13 High Sierra | Not yet | - |
 macOS 10.14 Mojave | Not yet | - |
 macOS 10.15 Catalina | Not yet | - |
 macOS 11 Big Sur | Not yet | - |
