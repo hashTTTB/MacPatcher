@@ -16,9 +16,9 @@ macOS 12 Monterey | Not yet | - |
 # Supported Devices
 | Model | Identifier | Notes |
 | :--- | :--- | :--- |
-MacBook Pro 15/17", Early 2008  or later | `MacBookPro4,1`+ | While patching works on the `MacBookPro4,1`, Wi-Fi don't. |
+MacBook Pro 15/17", Early 2008  or later | `MacBookPro4,1`+ | While patching works on the `MacBookPro4,1`, Wi-Fi doesn't. |
 MacBook 13", Late 2008, Unibody  or later | `MacBook5,1`+ | - |
-MacBook Air 13", Late 2008 or later | `MacBookAir2,1`+ | While patching works on the `MacBookAir2,1` (Late 2008), Wi-Fi don't. |
+MacBook Air 13", Late 2008 or later | `MacBookAir2,1`+ | While patching works on the `MacBookAir2,1` (Late 2008), Wi-Fi doesn't. |
 
 ## Notes:
 
