@@ -13,7 +13,9 @@ macOS 10.15 Catalina | Not yet | - |
 macOS 11 Big Sur | Not yet | - |
 macOS 12 Monterey | Not yet | - |
 
-# Supported Devices
+# macOS Sierra
+
+## Supported Devices
 | Model | Identifier | Notes |
 | :--- | :--- | :--- |
 MacBook Pro (15/17", Early 2008)  or later | `MacBookPro4,1`+ | While patching works on the `MacBookPro4,1`, Wi-Fi doesn't. |
@@ -26,7 +28,9 @@ There are two revisions of the `MacBookAir2,1`, a Late 2008 model and a Mid 2009
 
 While this patcher does work on Mac desktops, because macOS thinks your Mac is a `MacBookPro7,1`, macOS will run extremely buggy.
 
-# Tested Devices for macOS Sierra
+
+
+## Tested Devices
 | Model | Identifier | Notes | Tested by |
 | :--- | :--- | :--- | :--- |
 MacBook Pro (17", Mid 2009) | `MacBookPro5,2` | Everything works except keyboard, trackpad, middle USB port and Bluetooth. | [@hashTTTB](https://github.com/hashTTTB/) |
