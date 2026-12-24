@@ -30,7 +30,5 @@ While this patcher does work on Mac desktops, because macOS thinks your Mac is a
 | Model | Identifier | Notes | Tested by |
 | :--- | :--- | :--- | :--- |
 MacBook Pro 17", Mid 2009 | `MacBookPro5,2` | Everything works except keyboard, trackpad, middle USB port and Bluetooth. | [@hashTTTB](https://github.com/hashTTTB/) |
-MacBook 13", Late 2008, Unibody | `MacBook5,1` | Hasn't been installed yet, | [@hashTTTB](https://github.com/hashTTTB/) |
- usb devices don't work.
-
+MacBook 13", Late 2008, Unibody | `MacBook5,1` | Hasn't been installed yet, usb devices don't work. | [@hashTTTB](https://github.com/hashTTTB/) |
 
