@@ -2,6 +2,7 @@
 A tool that allows you to install macOS on an unsupported mac.
 
 WARNING: Because this project is still in beta, back up all of your important data in case something goes wrong.
+
 Note: Because the SystemUUID, SystemSerialNumber, and MLB have eben removed, you will need to sue GenSMBIOS to create them for the MacBookPro7,1
 
 # macOS Patching Status
