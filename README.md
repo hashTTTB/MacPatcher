@@ -8,7 +8,7 @@ Note: Because the SystemUUID, SystemSerialNumber, and MLB have been removed, you
 # macOS Patching Status
 | Version | Status | Notes |
 | :--- | :--- | :--- |
-macOS 10.12 Sierra | Supported | Keyboard, trackpad, Bluetooth, middle USB port, and Wi-Fi don't work on some models.
+macOS 10.12 Sierra | Supported in beta | Keyboard, trackpad, Bluetooth, middle USB port, and Wi-Fi don't work on some models.
 macOS 10.13 High Sierra | Not yet | - |
 macOS 10.14 Mojave | Not yet | - |
 macOS 10.15 Catalina | Not yet | - |
